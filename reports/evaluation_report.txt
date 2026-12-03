@@ -1,0 +1,20 @@
+FAKE NEWS DETECTION - EVALUATION REPORT
+
+Accuracy  : 0.9929
+Precision : 0.9954
+Recall    : 0.9912
+F1 Score  : 0.9933
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+   Real News       0.99      0.99      0.99      4163
+   Fake News       1.00      0.99      0.99      4797
+
+    accuracy                           0.99      8960
+   macro avg       0.99      0.99      0.99      8960
+weighted avg       0.99      0.99      0.99      8960
+
+CONFUSION MATRIX
+[[4141   22]
+ [  42 4755]]
